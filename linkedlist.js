@@ -37,8 +37,17 @@ class LinkedList {
         }
         return counter;
     }
-    
+
     head() {
         return this.head;
+    }
+
+    tail() {
+        if (!this.head) return null;
+        let pointer = this.head;
+        while (pointer.nextNode){
+            pointer = pointer.nextNode;
+        }
+        return pointer;
     }
 }

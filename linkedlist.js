@@ -89,4 +89,16 @@ class LinkedList {
         return false;
     }
     
+    find(value) {
+        let pointer = this.head;
+        let index = 0;
+        while (pointer) {
+            if (pointer.value === value) {
+                return index;
+            }
+            pointer = pointer.nextNode;
+            index++;
+        }
+        return null;
+    } 
 }

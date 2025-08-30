@@ -28,4 +28,13 @@ class LinkedList {
         this.head = new Node(value,this.head);
     }
 
+    size(){
+        let pointer = this.head;
+        let counter = 0;
+        while (pointer) {
+            counter++;
+            pointer = pointer.nextNode;
+        }
+        return counter;
+    }
 }

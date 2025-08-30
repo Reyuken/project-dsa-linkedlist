@@ -23,4 +23,9 @@ class LinkedList {
         }
         pointer.nextNode = newNode;
     }
+
+    prepend(value) {
+        this.head = new Node(value,this.head);
+    }
+
 }

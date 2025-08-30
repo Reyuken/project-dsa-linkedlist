@@ -45,24 +45,24 @@ class LinkedList {
     tail() {
         if (!this.head) return null;
         let pointer = this.head;
-        while (pointer.nextNode){
+        while (pointer.nextNode) {
             pointer = pointer.nextNode;
         }
         return pointer;
     }
 
-    at (index) {
+    at(index) {
         if (index < 0) return null;
         let pointer = this.head;
         let counter = 0;
-        while (pointer && (counter < index)){
-            counter++ ; 
+        while (pointer && (counter < index)) {
+            counter++;
             pointer = pointer.nextNode;
         }
         return pointer || null;
     }
 
-    pop(){
+    pop() {
         if (!this.head) return null;
         if (!this.head.nextNode) {
             const node = this.head;
@@ -70,11 +70,23 @@ class LinkedList {
             return node;
         }
         let pointer = this.head;
-        while (pointer.nextNode.nextNode){
+        while (pointer.nextNode.nextNode) {
             pointer = pointer.nextNode;
         }
         const node = pointer.nextNode;
         pointer.nextNode = null;
         return node;
     }
+
+    contains(value) {
+        let pointer = this.head;
+        while (pointer) {
+            if (pointer.value === value) {
+                return true;
+            }
+            pointer = pointer.nextNode;
+        }
+        return false;
+    }
+    
 }

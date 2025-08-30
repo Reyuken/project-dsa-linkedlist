@@ -50,4 +50,15 @@ class LinkedList {
         }
         return pointer;
     }
+
+    at (index) {
+        if (index < 0) return null;
+        let pointer = this.head;
+        let counter = 0;
+        while (pointer && (counter < index)){
+            counter++ ; 
+            pointer = pointer.nextNode;
+        }
+        return pointer || null;
+    }
 }

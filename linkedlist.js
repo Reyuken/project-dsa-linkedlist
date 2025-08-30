@@ -25,10 +25,10 @@ class LinkedList {
     }
 
     prepend(value) {
-        this.head = new Node(value,this.head);
+        this.head = new Node(value, this.head);
     }
 
-    size(){
+    size() {
         let pointer = this.head;
         let counter = 0;
         while (pointer) {
@@ -36,5 +36,9 @@ class LinkedList {
             pointer = pointer.nextNode;
         }
         return counter;
+    }
+    
+    head() {
+        return this.head;
     }
 }

@@ -61,4 +61,20 @@ class LinkedList {
         }
         return pointer || null;
     }
+
+    pop(){
+        if (!this.head) return null;
+        if (!this.head.nextNode) {
+            const node = this.head;
+            this.head = null;
+            return node;
+        }
+        let pointer = this.head;
+        while (pointer.nextNode.nextNode){
+            pointer = pointer.nextNode;
+        }
+        const node = pointer.nextNode;
+        pointer.nextNode = null;
+        return node;
+    }
 }

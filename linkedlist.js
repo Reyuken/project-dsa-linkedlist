@@ -1,0 +1,26 @@
+class Node {
+    constructor(value = null, nextNode = null) {
+        this.value = value;
+        this.nextNode = nextNode;
+    }
+
+}
+
+class LinkedList {
+    constructor(head = null) {
+        this.head = head;
+    }
+
+    append(value) {
+        let newNode = new Node(value);
+        if (this.head === null) {
+            this.head = newNode;
+            return;
+        }
+        let pointer = this.head;
+        while (pointer.nextNode) {
+            pointer = pointer.nextNode;
+        }
+        pointer.nextNode = newNode;
+    }
+}

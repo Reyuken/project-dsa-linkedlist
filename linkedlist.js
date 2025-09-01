@@ -101,4 +101,18 @@ class LinkedList {
         }
         return null;
     } 
+
+    toString() {
+        if (!this.head) {
+            console.log("null");
+            return;
+        } 
+        let pointer = this.head;
+        let linkString = "";
+        while (pointer) {
+            linkString += `(${pointer.value.toString()}) -> `;
+            pointer = pointer.nextNode;
+        }
+        console.log (linkString + "null");
+    }
 }

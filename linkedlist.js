@@ -104,8 +104,7 @@ class LinkedList {
 
     toString() {
         if (!this.head) {
-            console.log("null");
-            return;
+            return "null";
         } 
         let pointer = this.head;
         let linkString = "";
@@ -113,6 +112,8 @@ class LinkedList {
             linkString += `(${pointer.value.toString()}) -> `;
             pointer = pointer.nextNode;
         }
-        console.log (linkString + "null");
+        return linkString + "null";
     }
 }
+
+export default LinkedList;
